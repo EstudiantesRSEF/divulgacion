@@ -1,0 +1,121 @@
+---
+layout: post
+categories: 
+   - blog 
+   - Divulgación 
+title:  "El universo se traga información: la física de los agujeros negros"
+date: 2026-12-01 11:00
+author: Nadine López Aira
+redirect-from:
+excerpt: "Dos agujeros negros idénticos: a uno le lanzas la Tierra entera y al otro una bola de plomo. ¿Podrías distinguirlos? ¿Qué pasa con la información que cae en un agujero negro? ¿Desaparece para siempre? Un viaje por la relatividad general, la entropía, el principio holográfico y una apuesta entre Hawking, Thorne y Preskill, hasta uno de los mayores problemas abiertos de la física moderna."
+---
+
+<hr>
+
+<br>
+
+<p>
+Imagina este escenario: tienes dos agujeros negros exactamente idénticos en masa, carga y rotación. A uno de ellos le lanzas el planeta Tierra entero, con sus océanos, continentes, ciudades y bibliotecas; al otro, una simple bola de plomo perfectamente homogénea que pesa exactamente lo mismo. Una vez dentro, ¿serías capaz de distinguirlos? La respuesta corta es que no, y ahí es donde empieza verdaderamente el misterio.
+</p>
+
+<p>
+Estoy segura que todos hemos escuchado hablar alguna vez que un agujero negro es una región del espacio de la que nada puede escapar, ni siquiera la propia luz. Con suerte, has visto también alguna representación de estas entidades como gigantescas aspiradoras cósmicas que engullen todo lo que se encuentran a su paso. Pero… ¿qué pasa con toda la información que cae en un agujero negro? ¿desaparece para siempre? ¿se almacena?
+</p>
+
+<p>
+Y aquí es donde la cosa se empieza a poner interesante. Porque, según la mecánica cuántica, la información no debería desaparecer. Sin embargo, durante décadas, los agujeros negros parecían afirmarnos totalmente lo contrario. Señoras y señores, agárrense a sus asientos que vamos a enfrentarnos de manera sencilla a uno de los mayores problemas de la física moderna.
+</p>
+
+<p>
+La primera pregunta que se nos pasa por la cabeza es: ¿qué es realmente un agujero negro? Para responder a esta pregunta, que por sencilla que parezca, de fácil no tiene nada, dejadme remontarme a los inicios. Según la teoría de la relatividad general de Einstein, la gravedad no es simplemente una fuerza que atrae objetos; sino que la propia materia y energía deforman el espacio tiempo, un espacio de 4 dimensiones, y los objetos se mueven siguiendo la geometría del mismo.
+</p>
+
+<p>
+<img class="img-left" src="/img/blog/2026-12-01-Nadine-BH/foto1.jpg">
+Ilustremos esto para facilitar su comprensión. Imaginemos una sábana perfectamente estirada sobre la que colocamos una bola muy pesada. La sábana se deformará alrededor de ella. Si colocamos después otra bola, mucho más ligera, cerca de la primera, esta se moverá hacia ella siguiendo la deformación de la sábana. Aunque ambas bolas contribuyen a deformarla, la primera, al tener mucha más masa, produce una deformación mucho mayor y domina el movimiento de la segunda.
+</p>
+
+<p>
+Esta analogía nos permite hacernos una idea de lo que ocurre en relatividad general: la materia y la energía modifican la geometría del espacio-tiempo, y los objetos se mueven siguiendo esa geometría. Eso sí, la comparación tiene una limitación importante: en el ejemplo de la sábana es la gravedad terrestre la que hace que las bolas deformen la sábana, mientras que en la relatividad general no existe una «gravedad externa» que provoque esa curvatura; la propia materia y energía son las que determinan la geometría del espacio-tiempo.
+</p>
+
+<p>
+Ahora imaginemos que comprimimos una cantidad enorme de materia en una región cada vez más pequeña. Llega un momento en el que la deformación del espacio-tiempo es tan extrema que aparece una región del espacio-tiempo de la que ninguna trayectoria causal (es decir, físicamente posible, como la trayectoria de un objeto o de la luz) puede alcanzar el exterior y ahí hemos creado un agujero negro, cuya frontera recibe un nombre muy sugerente: <b>horizonte de sucesos</b>. Una vez algo atraviesa ese horizonte no puede volver a comunicarse con el exterior y cuando digo nada es nada: ni una nave espacial, ni una partícula ni siquiera un mísero rayo de luz.
+</p>
+
+<p>
+Os preguntaréis ahora, ¿y qué tiene que ver esto con la información del agujero negro?
+</p>
+
+<p>
+Pues dejadme poner un ejemplo para suavizar este difícil concepto. Supongamos que tenemos un libro y lo lanzamos a un agujero negro. Desde fuera, podemos conocer muchas propiedades del libro: su masa, su carga eléctrica o su momento angular, pero parece que hemos perdido toda la información detallada sobre él.
+</p>
+
+<p>
+Podríamos haber lanzado el mítico libro <i>Don Quijote</i>, un emocionante libro de electromagnetismo o una larga lista de la compra. Para el observador exterior, una vez que todo ha atravesado el horizonte, el agujero negro parece caracterizarse únicamente por unas pocas propiedades. Esto está relacionado con una famosa afirmación atribuida a John Wheeler: “Los agujeros negros no tienen pelo”.
+</p>
+
+<p>
+<img class="img-left" src="/img/blog/2026-12-01-Nadine-BH/foto2.jpg">
+Pero entonces surge una pregunta inevitable: ¿qué ocurre con la información que cayó en su interior? Imaginemos que arrojamos un ordenador a un agujero negro. El ordenador contiene una determinada información, pero el agujero negro termina evaporándose y solo queda la radiación de Hawking. Si esta radiación fuese completamente térmica, no contendría las correlaciones necesarias para reconstruir qué había dentro del ordenador. En ese caso, parecería que la información presente inicialmente ha desaparecido.
+</p>
+
+<p>
+Para entender mejor el problema, podemos recuperar una vieja conocida: la entropía. En termodinámica, la entropía está relacionada con el número de microestados compatibles con un determinado estado macroscópico. Lo sorprendente es que los agujeros negros también poseen entropía.
+</p>
+
+<p>
+En 1972, Jacob Bekenstein propuso que la entropía de un agujero negro debía ser proporcional al área de su horizonte de sucesos:
+</p>
+
+<p>
+  \[
+    S_{BH} = \frac{k_B c^3 A}{4 G \hbar}.
+  \]
+</p>
+
+<p>
+Fijémonos en algo tan sorprendente como desconcertante: en cualquier sistema físico ordinario, la entropía es una magnitud extensiva que escala con el volumen del objeto. Sin embargo, en un agujero negro ocurre lo contrario, ya que es proporcional al área de su superficie. <b>Este giro inesperado nos obliga a dar un salto radical en nuestra forma de pensar:</b> si la capacidad de almacenar información depende de la superficie y no del volumen, entonces… ¿podría el universo entero estar codificado de otra manera? ¿Puede el universo ser un holograma?
+</p>
+
+<p>
+Si la información de una región puede estar codificada en su frontera, quizá nuestro universo tenga una descripción completamente diferente de la que imaginamos. Esta es la idea detrás del <b>principio holográfico</b>. Un holograma es una imagen tridimensional que puede estar codificada en una superficie bidimensional. De forma extremadamente simplificada, el principio holográfico propone que la información contenida en una región del espacio podría describirse mediante grados de libertad definidos en su frontera.
+</p>
+
+<p>
+<img class="img-right" src="/img/blog/2026-12-01-Nadine-BH/foto3.jpg">
+Pero cuidado, esto no significa que vivamos literalmente dentro de una pantalla; significa algo mucho más interesante: quizá la descripción fundamental de la realidad tenga menos dimensiones de las que aparenta y una de las pistas que nos llevó hasta esta idea fueron precisamente los agujeros negros, pero no vamos a indagar más en este berenjenal. Entonces, rebobinando a nuestra pregunta inicial: ¿se destruye la información?
+</p>
+
+<p>
+Durante décadas, los físicos estuvieron divididos en este asunto: mientras que Hawking y Kip Thorne defendieron inicialmente que la información podía perderse para siempre en el interior de un agujero negro, John Preskill sostenía que la mecánica cuántica exigía la conservación de la misma. También Hooft y Leonard Susskind desarrollaron argumentos a favor de esta segunda posibilidad, que acabarían conduciendo hacia el principio holográfico.
+</p>
+
+<p>
+Como curiosidad, el debate llegó incluso a convertirse en una apuesta entre Hawking, Thorne y Preskill en 1997. Años después, en 2004, Hawking cambió de postura y reconoció que la información no tenía por qué perderse.
+</p>
+
+<p>
+Actualmente existe una enorme cantidad de trabajo teórico que apunta hacia una resolución en la que la información no se destruye, aunque todavía no tenemos una descripción completa y experimentalmente confirmada de cómo ocurre exactamente.
+</p>
+
+<p>
+Ideas como la correspondencia AdS/CFT (<i>Anti-de Sitter/Conformal Field Theory</i>), la complementariedad de los agujeros negros y, más recientemente, los cálculos relacionados con islas y la curva de Page han proporcionado pistas muy importantes, pero todavía no se ha conseguido atar los cabos.
+</p>
+
+<p>
+Así que para concluir, recordamos que la pregunta comenzó con algo aparentemente sencillo: ¿Qué ocurre cuando lanzamos un objeto a un agujero negro? Y acabamos hablando de termodinámica, mecánica cuántica, relatividad general, entropía e incluso de la posibilidad de que el espacio-tiempo tenga una descripción holográfica, pero en mi más humilde opinión, lo más fascinante es que el problema todavía no está completamente resuelto. Así que, por ahora, podemos estar tranquilos: el universo no se está comiendo nuestros libros, o al menos, no sabemos que lo esté haciendo.
+</p>
+
+<br>
+
+<p>
+<h2>Referencias:</h2>
+</p>
+
+<p>
+[1] J. D. Bekenstein, Black Holes and Entropy, Physical Review D 7, 2333 (1973).
+</p>
+<p>
+[2] S. W. Hawking, Black holes and thermodynamics, Physical Review D 13, 191 (1976).
+</p>
