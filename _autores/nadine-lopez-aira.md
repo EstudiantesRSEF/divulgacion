@@ -2,7 +2,7 @@
 layout: autor
 title: "Nadine López Aira"
 slug: nadine-lópez-aira
-image: /divulgacion/Divulgacion-cosas/Nadine_foto.png
+image: /divulgacion/Divulgacion-cosas/imagenes/autores/Nadine_foto.png
 universidad: "Universidad de Oviedo"
 origen: "Monforte de Lemos, Lugo"
 cumpleanos: "06/10/2006"
