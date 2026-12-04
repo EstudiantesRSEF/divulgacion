@@ -1,12 +1,13 @@
 # Este archivo se actualiza automáticamente cada noche mediante
 # .github/workflows/actualizar-visitas.yml — no lo edites a mano.
-/blog/: 295
+/blog/: 303
 /blog/2018/10/29/publica-con-nosotros/: 1
 /blog/2020/10/11/memristores/: 17
 /blog/2020/11/01/LauraRodriguezArriaga-1/: 5
 /blog/2020/11/08/LauraRodriguezArriaga-2/: 2
 /blog/2020/11/29/EntrevistaCarlosHernandezGarcia/: 2
 /blog/2020/12/12/ElMarDeFermi/: 122
+/blog/2021/03/09/EntrevistaAlejandroAsociacionismo/: 1
 /blog/2021/05/16/EmisionFrustrada/: 11
 /blog/2021/10/17/IPhO21/: 1
 /blog/2021/11/14/CartaDimisionAlejandro/: 7
@@ -28,7 +29,7 @@
 /blog/2025/11/16/SIPE25_Guitart/: 1
 /blog/2025/11/23/FRIKI5-Interpretaciones/: 6
 /blog/2025/11/26/Entrevista-Anxo-Parte1/: 3
-/blog/2025/11/30/Rafa-NumerosPrimos/: 26
+/blog/2025/11/30/Rafa-NumerosPrimos/: 27
 /blog/2025/12/04/Roberto-BL4S2025/: 8
 /blog/2025/12/08/FRIKI6-Interludio2/: 4
 /blog/2025/12/12/EntrevistaEdelsteinIII/: 2
@@ -38,7 +39,7 @@
 /blog/2026/02/28/ALM_Guitart/: 6
 /blog/2026/03/07/Entrevista-Juan-I/: 10
 /blog/2026/03/12/FRIKI8-Zenon/: 29
-/blog/2026/03/21/EntrevistaJuanII/: 11
+/blog/2026/03/21/EntrevistaJuanII/: 14
 /blog/2026/03/28/Eric_CERN/: 14
 /blog/2026/06/07/La_Sincronia_hizo_el_resto/: 16
 /blog/2026/06/12/Irreversible/: 4
@@ -47,17 +48,18 @@
 /blog/2026/07/10/Por_que_los_barcos_flotan/: 9
 /blog/2026/07/12/Alineacion_para_una_noche_rara/: 2
 /blog/2026/07/14/El_Demonio_de_Maxwell_1/: 32
-/blog/2026/07/21/El_latido_del_rio/: 21
+/blog/2026/07/18/El_dia_que_el_tiempo_me_salvo/: 1
+/blog/2026/07/21/El_latido_del_rio/: 22
 /blog/2026/07/22/El_Cielo_y_yo/: 10
-/blog/2026/07/23/VIDA/: 71
+/blog/2026/07/23/VIDA/: 72
 /blog/2026/11/14/PLANCKS26_Rafa_Irene/: 45
-/blog/2026/12/01/Nadine-BH/: 4
-/blog/autores/: 52
+/blog/2026/12/01/Nadine-BH/: 21
+/blog/autores/: 58
 /blog/secciones/concurso-relatos/: 17
-/blog/secciones/diario-de-un-friki/: 27
+/blog/secciones/diario-de-un-friki/: 29
 /blog/secciones/divulgacion/: 12
-/blog/secciones/entrevistas/: 16
-/blog/secciones/eventos/: 3
-/blog/secciones/gdee-por-el-mundo/: 54
-/blog/secciones/hall-of-fame/: 17
-/blog/secciones/reflexiones/: 10
+/blog/secciones/entrevistas/: 18
+/blog/secciones/eventos/: 4
+/blog/secciones/gdee-por-el-mundo/: 55
+/blog/secciones/hall-of-fame/: 18
+/blog/secciones/reflexiones/: 11
