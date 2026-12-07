@@ -1,6 +1,6 @@
 # Este archivo se actualiza automáticamente cada noche mediante
 # .github/workflows/actualizar-visitas.yml — no lo edites a mano.
-/blog/: 303
+/blog/: 304
 /blog/2018/10/29/publica-con-nosotros/: 1
 /blog/2020/10/11/memristores/: 17
 /blog/2020/11/01/LauraRodriguezArriaga-1/: 5
@@ -9,7 +9,7 @@
 /blog/2020/12/12/ElMarDeFermi/: 122
 /blog/2021/03/09/EntrevistaAlejandroAsociacionismo/: 1
 /blog/2021/05/16/EmisionFrustrada/: 11
-/blog/2021/10/17/IPhO21/: 1
+/blog/2021/10/17/IPhO21/: 2
 /blog/2021/11/14/CartaDimisionAlejandro/: 7
 /blog/2021/11/25/ComputacionCuanticaHoy/: 1
 /blog/2021/12/03/PalabrasDespedidaAlejandro/: 7
@@ -54,9 +54,9 @@
 /blog/2026/07/23/VIDA/: 72
 /blog/2026/11/14/PLANCKS26_Rafa_Irene/: 45
 /blog/2026/12/01/Nadine-BH/: 24
-/blog/autores/: 58
+/blog/autores/: 60
 /blog/secciones/concurso-relatos/: 18
-/blog/secciones/diario-de-un-friki/: 29
+/blog/secciones/diario-de-un-friki/: 30
 /blog/secciones/divulgacion/: 13
 /blog/secciones/entrevistas/: 19
 /blog/secciones/eventos/: 5
