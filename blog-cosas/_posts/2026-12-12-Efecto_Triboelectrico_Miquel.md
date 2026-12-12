@@ -4,7 +4,7 @@ categories:
    - blog 
    - Divulgación 
 title:  "No entendemos qué pasa cuando frotamos un globo con el pelo - El efecto Triboeléctrico"
-date: 2026-12-08 11:00
+date: 2026-12-12 11:00
 author: Miquel Castander Masachs
 redirect-from:
 excerpt: "La electricidad estática está en todas partes, desde un globo frotado con el pelo hasta la formación de planetas alrededor de una estrella, y aun así no sabemos prácticamente nada sobre ella. ¿Por qué ni siquiera sabemos predecir qué objeto se cargará positivamente? ¿Pueden dos muestras idénticas ordenarse espontáneamente en una serie triboeléctrica? Un repaso a dos experimentos recientes que han resuelto parte del misterio."
