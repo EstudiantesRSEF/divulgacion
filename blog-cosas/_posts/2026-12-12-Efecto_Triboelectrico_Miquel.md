@@ -45,7 +45,7 @@ Preparamos 8 muestras idénticas de polidimetilsiloxano (PDMS) y las identificam
 
 <br>
 
-<img class="img-center-large" src="/img/blog/2026-12-08-Efecto_Triboelectrico_Miquel/Figura1.png">
+<img class="img-center-large" src="/divulgacion/img/blog/2026-12-08-Efecto_Triboelectrico_Miquel/Figura1.png">
 
 <p>
 <i><b>Figura 1</b>: Muestras idénticas se ordenan espontáneamente formando una serie triboeléctrica perfecta. Cada día medimos la carga intercambiada entre todas las posibles parejas de muestras. Creamos una matriz para cada día en la que los colores indican la carga que obtiene la muestra de la columna (por ejemplo, el primer día, la muestra G se cargó negativamente, color azul, frente la muestra B, y el quinto día, la muestra F se cargó negativamente frente todas las otras muestras). [4]</i>
