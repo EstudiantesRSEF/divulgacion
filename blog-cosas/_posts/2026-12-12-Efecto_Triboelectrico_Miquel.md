@@ -4,6 +4,7 @@ categories:
    - blog 
    - Divulgación 
 title:  "No entendemos qué pasa cuando frotamos un globo con el pelo - El efecto Triboeléctrico"
+cover: "/divulgacion/img/blog/2026-12-08-Efecto_Triboelectrico_Miquel/foto2.jpg"
 date: 2026-12-12 11:00
 author: Miquel Castander Masachs
 redirect-from:
