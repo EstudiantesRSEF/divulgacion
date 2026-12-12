@@ -4,7 +4,7 @@ categories:
    - blog 
    - Divulgación 
 title:  "No entendemos qué pasa cuando frotamos un globo con el pelo - El efecto Triboeléctrico"
-cover: "/divulgacion/img/blog/2026-12-08-Efecto_Triboelectrico_Miquel/foto2.jpg"
+cover: "/divulgacion/img/blog/2026-12-08-Efecto_Triboelectrico_Miquel/Figura2.png"
 date: 2026-12-12 11:00
 author: Miquel Castander Masachs
 redirect-from:
@@ -45,7 +45,7 @@ Preparamos 8 muestras idénticas de polidimetilsiloxano (PDMS) y las identificam
 
 <br>
 
-<img class="img-center-large" src="/img/blog/2026-12-08-Efecto_Triboelectrico_Miquel/foto1.jpg">
+<img class="img-center-large" src="/img/blog/2026-12-08-Efecto_Triboelectrico_Miquel/Figura1.png">
 
 <p>
 <i><b>Figura 1</b>: Muestras idénticas se ordenan espontáneamente formando una serie triboeléctrica perfecta. Cada día medimos la carga intercambiada entre todas las posibles parejas de muestras. Creamos una matriz para cada día en la que los colores indican la carga que obtiene la muestra de la columna (por ejemplo, el primer día, la muestra G se cargó negativamente, color azul, frente la muestra B, y el quinto día, la muestra F se cargó negativamente frente todas las otras muestras). [4]</i>
@@ -59,7 +59,7 @@ Si nos fijamos, vemos alguna serie triboeléctrica circular: el primer día, la 
 
 <br>
 
-<img class="img-center" src="/img/blog/2026-12-08-Efecto_Triboelectrico_Miquel/foto2.jpg">
+<img class="img-center" src="/divulgacion/img/blog/2026-12-08-Efecto_Triboelectrico_Miquel/Figura2.png">
 
 <p>
 <i><b>Figura 2</b>: Aparente aleatoriedad de cargas. Enmarcamos y extraemos una parte de la matriz del día 1, donde vemos que la muestra A se carga positivamente frente a la G, la G frente a la E, y la E frente a la A. Esto sugiere que las muestras se cargan aleatoriamente. [4]</i>
@@ -93,7 +93,7 @@ Para averiguarlo, analizamos con un espectrómetro nuestras muestras antes y des
 
 <br>
 
-<img class="img-center" src="/img/blog/2026-12-08-Efecto_Triboelectrico_Miquel/foto3.jpg">
+<img class="img-center" src="/divulgacion/img/blog/2026-12-08-Efecto_Triboelectrico_Miquel/Figura3.png">
 
 <p>
 <i><b>Figura 3</b>: Cantidad de iones C<sub>3</sub>H<sub>6</sub><sup>+</sup> detectados en una muestra por un espectrómetro con resolución espacial. Vemos que exponer el dióxido de silicio a altas temperaturas elimina la presencia de este compuesto de carbono. [1]</i>
@@ -107,7 +107,7 @@ Es más, Grosjean, Ostermann, Sauer et al. dan un paso más y estudian diversos 
 
 <br>
 
-<img class="img-center-large" src="/img/blog/2026-12-08-Efecto_Triboelectrico_Miquel/foto4.jpg">
+<img class="img-center-large" src="/divulgacion/img/blog/2026-12-08-Efecto_Triboelectrico_Miquel/Figura4.png">
 
 <p>
 <i><b>Figura 4</b>: Matrices con las cargas obtenidas tras un contacto para cada combinación de materiales, inicialmente y después de calentar las muestras. Como en la figura 1, los colores indican la carga que obtiene la muestra de la columna. [1]</i>
