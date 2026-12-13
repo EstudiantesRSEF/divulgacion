@@ -1,8 +1,8 @@
 # Este archivo se actualiza automáticamente cada noche mediante
 # .github/workflows/actualizar-visitas.yml — no lo edites a mano.
-/blog/: 313
+/blog/: 320
 /blog/2018/10/29/publica-con-nosotros/: 1
-/blog/2020/10/11/memristores/: 19
+/blog/2020/10/11/memristores/: 20
 /blog/2020/11/01/LauraRodriguezArriaga-1/: 5
 /blog/2020/11/08/LauraRodriguezArriaga-2/: 2
 /blog/2020/11/29/EntrevistaCarlosHernandezGarcia/: 2
@@ -16,7 +16,7 @@
 /blog/2022/02/18/MuerteTermica/: 11
 /blog/2023/10/22/MateriaOscura/: 3
 /blog/2024/05/21/EntrevistaLuisViña/: 4
-/blog/2025/01/22/PremioNobel2023/: 2
+/blog/2025/01/22/PremioNobel2023/: 3
 /blog/2025/07/17/Entrevista_Anne/: 8
 /blog/2025/07/19/FRIKI1-Nubes-Kelvin/: 11
 /blog/2025/07/20/Amor-I/: 8
@@ -54,7 +54,8 @@
 /blog/2026/07/23/VIDA/: 73
 /blog/2026/11/14/PLANCKS26_Rafa_Irene/: 48
 /blog/2026/12/01/Nadine-BH/: 28
-/blog/autores/: 61
+/blog/2026/12/12/Efecto_Triboelectrico_Miquel/: 5
+/blog/autores/: 62
 /blog/secciones/concurso-relatos/: 18
 /blog/secciones/diario-de-un-friki/: 31
 /blog/secciones/divulgacion/: 13
