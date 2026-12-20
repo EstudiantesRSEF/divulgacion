@@ -1,6 +1,6 @@
 # Este archivo se actualiza automáticamente cada noche mediante
 # .github/workflows/actualizar-visitas.yml — no lo edites a mano.
-/blog/: 340
+/blog/: 343
 /blog/2018/10/29/publica-con-nosotros/: 1
 /blog/2020/10/11/memristores/: 21
 /blog/2020/11/01/LauraRodriguezArriaga-1/: 5
@@ -54,13 +54,13 @@
 /blog/2026/07/23/VIDA/: 73
 /blog/2026/11/14/PLANCKS26_Rafa_Irene/: 48
 /blog/2026/12/01/Nadine-BH/: 59
-/blog/2026/12/12/Efecto_Triboelectrico_Miquel/: 13
+/blog/2026/12/12/Efecto_Triboelectrico_Miquel/: 25
 /blog/autores/: 66
 /blog/secciones/concurso-relatos/: 18
-/blog/secciones/diario-de-un-friki/: 32
+/blog/secciones/diario-de-un-friki/: 33
 /blog/secciones/divulgacion/: 13
 /blog/secciones/entrevistas/: 19
 /blog/secciones/eventos/: 5
 /blog/secciones/gdee-por-el-mundo/: 60
-/blog/secciones/hall-of-fame/: 18
+/blog/secciones/hall-of-fame/: 19
 /blog/secciones/reflexiones/: 12
