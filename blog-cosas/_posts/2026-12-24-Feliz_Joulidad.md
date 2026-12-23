@@ -126,7 +126,7 @@ Con esto, concluyo esta entrada, deseándoos una muy feliz navidad, que os traig
 <img class="img-center" src="/divulgacion/img/blog/2026-12-24-Feliz_Joulidad/foto4.jpg">
 
 <p>
-<i>**Disclaimer: Imagen 3 generada por IA</i>
+<i>Declaración IA</i>: Imagen 4 generada por IA
 </p>
 
 <br>
