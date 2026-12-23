@@ -77,6 +77,8 @@ Donde:
   <li>\(t\) es el tiempo durante el que circula la corriente.</li>
 </ul>
 
+<br>
+
 <p>
 <img class="img-right" src="/divulgacion/img/blog/2026-12-24-Feliz_Joulidad/foto2.jpg">
 Pero Joule no se quedó ahí. Su gran obsesión era comprender qué relación existía entre el trabajo mecánico y el calor. Por aquel entonces, muchos científicos defendían la <b>teoría del calórico</b>, propuesta por Antoine Lavoisier, según la cual el calor era una especie de fluido invisible que pasaba de unos cuerpos a otros y cuya cantidad se conservaba. De hecho, Lavoisier y Pierre-Simon Laplace llegaron a diseñar un calorímetro de hielo para medir el calor liberado por la combustión del carbón o por un ser vivo al respirar, comprobando que la cantidad de agua derretida era proporcional al calor producido y que la respiración funcionaba como una especie de combustión lenta.
