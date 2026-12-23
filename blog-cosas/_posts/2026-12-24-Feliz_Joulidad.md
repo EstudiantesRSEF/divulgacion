@@ -83,7 +83,7 @@ Pero Joule no se quedó ahí. Su gran obsesión era comprender qué relación ex
 </p>
 
 <p>
-<img class="img-right" src="/divulgacion/img/blog/2026-12-24-Feliz_Joulidad/foto3.jpg">
+<img class="img-right" src="/divulgacion/img/blog/2026-12-24-Feliz_Joulidad/foto3.png">
 Sin embargo, Joule sospechaba que aquella explicación no terminaba de encajar, y decidió demostrarlo experimentalmente. Imagina la siguiente escena: un recipiente lleno de agua, unas paletas sumergidas en su interior y un sistema de pesas que, al caer por efecto de la gravedad, hacen girar esas paletas. Al girar, las paletas agitan el agua y realizan trabajo sobre ella. Joule midió cuidadosamente la temperatura antes y después del experimento y observó algo fascinante: el agua había aumentado ligeramente su temperatura. Y aquí la pregunta que nos estamos haciendo todos: ¿Y de dónde había salido esa energía? ¡De las pesas al caer! La energía potencial gravitatoria de las pesas se transformaba en energía mecánica y, mediante el movimiento de las paletas, acababa aumentando la energía interna del agua.
 </p>
 
@@ -123,7 +123,7 @@ Así que estas Navidades, cuando estés calentándote junto a la chimenea, acué
 Con esto, concluyo esta entrada, deseándoos una muy feliz navidad, que os traigan muchos regalos y tal como pone la camiseta que pedí yo: <b>May Joule be with you!</b>
 </p>
 
-<img class="img-center" src="/divulgacion/img/blog/2026-12-24-Feliz_Joulidad/foto4.jpg">
+<img class="img-center" src="/divulgacion/img/blog/2026-12-24-Feliz_Joulidad/foto4.jpeg">
 
 <p>
 <i>Declaración IA</i>: Imagen 4 generada por IA
