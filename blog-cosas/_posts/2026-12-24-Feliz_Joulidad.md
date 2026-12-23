@@ -8,7 +8,7 @@ cover: "/divulgacion/img/blog/2026-12-24-Feliz_Joulidad/foto1.jpg"
 date: 2026-12-24 11:00
 author: Nadine López Aira
 redirect-from:
-excerpt: "¿Cómo que «entrar en calor»? Hoy, 24 de diciembre, además de Nochebuena, es el cumpleaños de James Prescott Joule, el cervecero que acabó cambiando para siempre nuestra manera de entender el calor. Un especial navideño sobre el efecto Joule, la equivalencia entre trabajo y calor, el efecto Joule-Thomson y por qué, en Física, nadie «coge» calor junto a la chimenea."
+excerpt: "¿Cómo que «entrar en calor»? Hoy, 24 de diciembre, además de Nochebuena, es el cumpleaños de James Prescott Joule, el «cervecero» que acabó cambiando para siempre nuestra manera de entender el calor. Un especial navideño sobre el efecto Joule, la equivalencia entre trabajo y calor, el efecto Joule-Thomson y por qué, en Física, nadie «coge» calor junto a la chimenea."
 ---
 
 <hr>
