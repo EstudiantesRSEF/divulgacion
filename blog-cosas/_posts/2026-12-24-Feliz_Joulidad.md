@@ -17,7 +17,7 @@ excerpt: "¿Cómo que «entrar en calor»? Hoy, 24 de diciembre, además de Noch
 
 <p>
 <img class="img-right" src="/divulgacion/img/blog/2026-12-24-Feliz_Joulidad/foto1.jpg">
-Por fin, Navidad… Época ansiada para muchos, llena de reencuentros emotivos, incómodas cenas familiares, amigos invisibles en los que, por alguna extraña razón, siempre acabas dando más de lo que recibes, y peleas de nieve que terminan con todo el mundo alrededor de la chimenea intentando entrar en calor… Pero, espera un momento… Echa el carro, Magdaleno. ¿Cómo que entrar en calor?
+Por fin, Navidad… Época ansiada para muchos, llena de reencuentros emotivos, incómodas cenas familiares, amigos invisibles en los que, por alguna extraña razón, siempre acabas dando más de lo que recibes, y peleas de nieve que terminan con todo el mundo alrededor de la chimenea intentando entrar en calor… Pero, espera un momento… Echa el freno, Magdaleno. ¿Cómo que entrar en calor?
 </p>
 
 <p>
