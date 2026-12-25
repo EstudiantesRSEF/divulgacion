@@ -1,6 +1,6 @@
 # Este archivo se actualiza automáticamente cada noche mediante
 # .github/workflows/actualizar-visitas.yml — no lo edites a mano.
-/blog/: 355
+/blog/: 357
 /blog/2018/10/29/publica-con-nosotros/: 1
 /blog/2020/10/11/memristores/: 21
 /blog/2020/11/01/LauraRodriguezArriaga-1/: 5
@@ -13,7 +13,7 @@
 /blog/2021/11/14/CartaDimisionAlejandro/: 7
 /blog/2021/11/25/ComputacionCuanticaHoy/: 1
 /blog/2021/12/03/PalabrasDespedidaAlejandro/: 7
-/blog/2022/02/18/MuerteTermica/: 14
+/blog/2022/02/18/MuerteTermica/: 17
 /blog/2023/10/22/MateriaOscura/: 3
 /blog/2024/05/21/EntrevistaLuisViña/: 4
 /blog/2025/01/22/PremioNobel2023/: 9
@@ -51,15 +51,15 @@
 /blog/2026/07/18/El_dia_que_el_tiempo_me_salvo/: 2
 /blog/2026/07/21/El_latido_del_rio/: 23
 /blog/2026/07/22/El_Cielo_y_yo/: 10
-/blog/2026/07/23/VIDA/: 74
+/blog/2026/07/23/VIDA/: 75
 /blog/2026/11/14/PLANCKS26_Rafa_Irene/: 49
 /blog/2026/12/01/Nadine-BH/: 61
-/blog/2026/12/12/Efecto_Triboelectrico_Miquel/: 27
-/blog/2026/12/24/Feliz_Joulidad/: 15
+/blog/2026/12/12/Efecto_Triboelectrico_Miquel/: 31
+/blog/2026/12/24/Feliz_Joulidad/: 36
 /blog/autores/: 69
 /blog/secciones/concurso-relatos/: 18
-/blog/secciones/diario-de-un-friki/: 33
-/blog/secciones/divulgacion/: 13
+/blog/secciones/diario-de-un-friki/: 34
+/blog/secciones/divulgacion/: 14
 /blog/secciones/entrevistas/: 19
 /blog/secciones/eventos/: 5
 /blog/secciones/gdee-por-el-mundo/: 60
