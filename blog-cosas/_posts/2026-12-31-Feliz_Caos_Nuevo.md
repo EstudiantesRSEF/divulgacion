@@ -4,7 +4,7 @@ categories:
    - blog 
    - Divulgación 
 title:  "Feliz caos nuevo: efemérides caducadas"
-cover: "/divulgacion/img/blog/2026-12-31-Especial_Ano_Nuevo/foto1.webp"
+cover: "/divulgacion/img/blog/2026-12-31-Feliz_Caos_Nuevo/foto1.webp"
 date: 2026-12-31 11:00
 author: Nadine López Aira
 redirect-from:
@@ -39,7 +39,7 @@ El problema es que nuestro sistema solar no tiene dos cuerpos. Tiene una estrell
 Basta añadir un tercer cuerpo, por ejemplo, el Sol, la Tierra y Júpiter, o incluso el sistema Sol-Tierra-Luna, para que desaparezca la elegancia analítica del problema de dos cuerpos. En el problema general de los tres cuerpos, las ecuaciones diferenciales acopladas no admiten una solución cerrada general expresable mediante funciones elementales, y la conservación de la energía y del momento angular total ya no basta para confinar el movimiento a una curva periódica simple.
 </p>
 
-<img class="img-center" src="/divulgacion/img/blog/2026-12-31-Especial_Ano_Nuevo/foto1.webp">
+<img class="img-center" src="/divulgacion/img/blog/2026-12-31-Feliz_Caos_Nuevo/foto1.webp">
 
 <p>
 A finales del siglo XIX, el matemático francés Henri Poincaré, conocido mundialmente por su famoso problema de Poincaré (problema del milenio hasta que fue resuelto por Perelman en el 2006), demostró algo aún más profundo al estudiar la estabilidad del sistema solar: incluso cuando las perturbaciones parecen minúsculas, la interacción gravitatoria mutua introduce una sensibilidad extrema a las condiciones iniciales y una intrincada red de trayectorias que se enredan en el espacio de fases. El calendario gregoriano supone que la Tierra recorre un bucle periódico bien comportado. Sin embargo la dinámica hamiltoniana está ahí para recordarnos que ese bucle es solo una aproximación de primer orden.
@@ -49,7 +49,7 @@ A finales del siglo XIX, el matemático francés Henri Poincaré, conocido mundi
 En la práctica, cada vuelta que da la Tierra alrededor del Sol queda ligeramente deformada por varias perturbaciones superpuestas. En primer lugar, y quizás la causa más notoria: <b>el tirón constante de Júpiter y Venus</b>: aunque el Sol concentra más del 99,8 % de la masa del sistema solar, los planetas gigantes y nuestros vecinos cercanos ejercen aceleraciones perturbadoras continuas. Júpiter, por su enorme masa, y Venus, por su cercanía, modifican ligeramente el semieje mayor, la excentricidad y la orientación del plano orbital terrestre de un año a otro.
 </p>
 
-<img class="img-center" src="/divulgacion/img/blog/2026-12-31-Especial_Ano_Nuevo/foto2.jpg">
+<img class="img-center" src="/divulgacion/img/blog/2026-12-31-Feliz_Caos_Nuevo/foto2.jpg">
 
 <p>
 Por otro lado, <b>la precesión del perihelio</b> también afecta en gran medida: lejos de permanecer fija en el espacio respecto a las estrellas lejanas, la línea que une el Sol con el punto de máximo acercamiento de la Tierra, es decir, el perihelio, gira lentamente. La mayor parte de este avance angular se debe a las perturbaciones gravitatorias de los demás planetas en el marco newtoniano, a lo que se suma una pequeña contribución extra de la relatividad general debida a la curvatura del espacio-tiempo generada por el Sol. Como resultado, la órbita terrestre dibuja en realidad una roseta abierta, no una elipse cerrada.
@@ -63,7 +63,7 @@ Por última y quizás con la que más familiarizados estemos: <b>el bamboleo Tie
 Si ampliamos la escala temporal de un par de años a decenas o cientos de miles de años, la falta de cierre orbital deja de ser una curiosidad friki y se convierte en determinante para la climatología terrestre. Las perturbaciones planetarias hacen que los propios parámetros orbitales de la Tierra oscilen de forma casi periódica en los llamados <b>ciclos de Milankovitch</b>, dados por las variaciones en excentricidad, oblicuidad y precesión terrestre tal como se ve en la siguiente figura:
 </p>
 
-<img class="img-center-large" src="/divulgacion/img/blog/2026-12-31-Especial_Ano_Nuevo/foto3.jpg">
+<img class="img-center-large" src="/divulgacion/img/blog/2026-12-31-Feliz_Caos_Nuevo/foto3.jpg">
 
 <br>
 
