@@ -4,7 +4,7 @@ categories:
    - blog 
    - Divulgación 
 title:  "Feliz caos nuevo: efemérides caducadas"
-cover: "/divulgacion/img/blog/2026-12-31-Especial_Ano_Nuevo/foto1.jpg"
+cover: "/divulgacion/img/blog/2026-12-31-Especial_Ano_Nuevo/foto1.webp"
 date: 2026-12-31 11:00
 author: Nadine López Aira
 redirect-from:
@@ -39,7 +39,7 @@ El problema es que nuestro sistema solar no tiene dos cuerpos. Tiene una estrell
 Basta añadir un tercer cuerpo, por ejemplo, el Sol, la Tierra y Júpiter, o incluso el sistema Sol-Tierra-Luna, para que desaparezca la elegancia analítica del problema de dos cuerpos. En el problema general de los tres cuerpos, las ecuaciones diferenciales acopladas no admiten una solución cerrada general expresable mediante funciones elementales, y la conservación de la energía y del momento angular total ya no basta para confinar el movimiento a una curva periódica simple.
 </p>
 
-<img class="img-center" src="/divulgacion/img/blog/2026-12-31-Especial_Ano_Nuevo/foto1.jpg">
+<img class="img-center" src="/divulgacion/img/blog/2026-12-31-Especial_Ano_Nuevo/foto1.webp">
 
 <p>
 A finales del siglo XIX, el matemático francés Henri Poincaré, conocido mundialmente por su famoso problema de Poincaré (problema del milenio hasta que fue resuelto por Perelman en el 2006), demostró algo aún más profundo al estudiar la estabilidad del sistema solar: incluso cuando las perturbaciones parecen minúsculas, la interacción gravitatoria mutua introduce una sensibilidad extrema a las condiciones iniciales y una intrincada red de trayectorias que se enredan en el espacio de fases. El calendario gregoriano supone que la Tierra recorre un bucle periódico bien comportado. Sin embargo la dinámica hamiltoniana está ahí para recordarnos que ese bucle es solo una aproximación de primer orden.
