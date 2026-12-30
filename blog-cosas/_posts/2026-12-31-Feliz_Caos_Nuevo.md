@@ -3,7 +3,7 @@ layout: post
 categories: 
    - blog 
    - Divulgación 
-title:  "Especial de Año Nuevo"
+title:  "Feliz caos nuevo: efemérides caducadas"
 cover: "/divulgacion/img/blog/2026-12-31-Especial_Ano_Nuevo/foto1.jpg"
 date: 2026-12-31 11:00
 author: Nadine López Aira
