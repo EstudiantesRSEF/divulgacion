@@ -1,6 +1,6 @@
 # Este archivo se actualiza automáticamente cada noche mediante
 # .github/workflows/actualizar-visitas.yml — no lo edites a mano.
-/blog/: 375
+/blog/: 377
 /blog/2018/10/29/publica-con-nosotros/: 2
 /blog/2020/10/11/memristores/: 22
 /blog/2020/11/01/LauraRodriguezArriaga-1/: 5
@@ -14,7 +14,7 @@
 /blog/2021/10/17/IPhO21/: 3
 /blog/2021/10/24/JornadasDeVerano2021/: 1
 /blog/2021/11/14/CartaDimisionAlejandro/: 8
-/blog/2021/11/25/ComputacionCuanticaHoy/: 2
+/blog/2021/11/25/ComputacionCuanticaHoy/: 3
 /blog/2021/12/03/PalabrasDespedidaAlejandro/: 8
 /blog/2022/02/18/MuerteTermica/: 30
 /blog/2022/05/15/lado-oscuro-IA/: 1
@@ -33,7 +33,7 @@
 /blog/2025/10/22/EntrevistaEdelsteinII/: 6
 /blog/2025/11/04/Nafski_Peralta/: 5
 /blog/2025/11/16/SIPE25_Guitart/: 2
-/blog/2025/11/23/FRIKI5-Interpretaciones/: 14
+/blog/2025/11/23/FRIKI5-Interpretaciones/: 16
 /blog/2025/11/26/Entrevista-Anxo-Parte1/: 5
 /blog/2025/11/30/Rafa-NumerosPrimos/: 43
 /blog/2025/12/04/Roberto-BL4S2025/: 10
@@ -59,13 +59,13 @@
 /blog/2026/07/22/El_Cielo_y_yo/: 11
 /blog/2026/07/23/VIDA/: 76
 /blog/2026/11/14/PLANCKS26_Rafa_Irene/: 51
-/blog/2026/12/01/Nadine-BH/: 74
+/blog/2026/12/01/Nadine-BH/: 75
 /blog/2026/12/12/Efecto_Triboelectrico_Miquel/: 42
-/blog/2026/12/24/Feliz_Joulidad/: 55
-/blog/2026/12/31/Feliz_Caos_Nuevo/: 36
+/blog/2026/12/24/Feliz_Joulidad/: 57
+/blog/2026/12/31/Feliz_Caos_Nuevo/: 44
 /blog/autores/: 74
 /blog/secciones/concurso-relatos/: 18
-/blog/secciones/diario-de-un-friki/: 36
+/blog/secciones/diario-de-un-friki/: 37
 /blog/secciones/divulgacion/: 15
 /blog/secciones/entrevistas/: 19
 /blog/secciones/eventos/: 8
